@@ -1,0 +1,10 @@
+# 二维码备份（非部署所需，避免仓库冗余）
+assets/wechat-qr-original.png
+assets/wechat-qr-cropped.png
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 占位二维码
+assets/wechat-qr-placeholder.png
